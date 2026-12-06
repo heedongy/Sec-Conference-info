@@ -29,8 +29,9 @@
       date: "2027-10-11/2027-10-15"
       link: https://www.sigsac.org/ccs/CCS2027/
       deadline:
-        - TBA
-      comment: Main research-paper submission deadline TBA.
+        - "2027-01-15 23:59"
+        - "2027-04-19 23:59"
+      comment: Draft abstract deadlines on Jan 11 and Apr 12 AoE.
       place: Atlanta, USA
 
 - name: USENIX Security
@@ -108,7 +109,6 @@
       link: https://ifipsec.org/cfp.html
       deadline:
         - "2026-12-15 23:59"
-      comment: Submission deadline is December 15 2026 AoE.
       place: Linköping, Sweden
 
 - name: WWW
