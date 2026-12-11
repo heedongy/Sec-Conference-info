@@ -44,6 +44,7 @@
       deadline:
         - "2026-08-25 23:59"
         - "2027-01-26 23:59"
+      comment: Abstract deadline on Jan 19 2027 AoE.
       place: Denver, CO, USA
     - year: 2028
       date: "2028-08-16/2028-08-18"
@@ -200,8 +201,8 @@
       date: "2028-04-29/2028-05-07"
       link: https://conf.researchr.org/home/icse-2028
       deadline:
-        - "2027-07-01 23:59"
-      comment: Abstract deadline on June 24 2027 AoE.
+        - "2027-06-30 23:59"
+      comment: Abstract deadline on Jun 23 2027 AoE.
       place: Hawaii, USA
 
 - name: ASE
