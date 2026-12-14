@@ -159,13 +159,7 @@
 - name: ACSAC
   description: Annual Computer Security Applications Conference
   tags: [SEC, CONF, BKIF-2]
-  editions:
-    - year: 2026
-      date: "2026-12-07/2026-12-11"
-      link: https://www.acsac.org/
-      deadline:
-        - "2026-05-26 23:59"
-      place: Los Angeles, California, USA
+  editions: []
 
 - name: DSN
   description: The International Conference on Dependable Systems and Networks
