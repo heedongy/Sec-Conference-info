@@ -136,7 +136,7 @@
   tags: [SEC, CONF, BKIF-2]
   editions:
     - year: 2027
-      date: "2027-04-19/2027-04-23"
+      date: "2027-04-19/2027-04-22"
       link: https://2027.eurosys.org
       deadline:
         - "2026-05-14 23:59"
@@ -207,7 +207,7 @@
       date: "2027-10-24/2027-10-28"
       link: https://conf.researchr.org/home/ase-2027
       deadline:
-        - "2027-03-10"
+        - "2027-03-10 23:59"
       comment: Abstract deadline on Mar 4 2027 AoE.
       place: El Paso, Texas, USA
 
