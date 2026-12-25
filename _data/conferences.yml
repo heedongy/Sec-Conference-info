@@ -31,7 +31,7 @@
       deadline:
         - "2027-01-15 23:59"
         - "2027-04-19 23:59"
-      comment: Draft abstract deadlines on Jan 11 and Apr 12 AoE.
+      comment: Abstract deadlines on Jan 11 and Apr 12 2027 AoE.
       place: Atlanta, USA
 
 - name: USENIX Security
@@ -136,7 +136,7 @@
   tags: [SEC, CONF, BKIF-2]
   editions:
     - year: 2027
-      date: "2027-04-19/2027-04-23"
+      date: "2027-04-19/2027-04-22"
       link: https://2027.eurosys.org
       deadline:
         - "2026-05-14 23:59"
@@ -160,11 +160,11 @@
   description: Annual Computer Security Applications Conference
   tags: [SEC, CONF, BKIF-2]
   editions:
-    - year: 2026
-      date: "2026-12-07/2026-12-11"
+    - year: 2027
+      date: "2027-12-06/2027-12-10"
       link: https://www.acsac.org/
       deadline:
-        - "2026-05-26 23:59"
+        - TBA
       place: Los Angeles, California, USA
 
 - name: DSN
