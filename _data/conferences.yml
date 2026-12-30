@@ -66,6 +66,17 @@
         - "2026-08-19 23:59"
       place: Seoul, South Korea
 
+- name: NDSS BAR
+  description: Workshop on Binary Analysis Research
+  tags: [SEC, SHOP]
+  editions:
+    - year: 2027
+      date: "2027-03-26/2027-03-26"
+      link: https://www.ndss-symposium.org/ndss2027/submissions/cfp-bar/
+      deadline:
+        - "2027-02-02"
+      place: Seoul, South Korea
+
 - name: ESORICS
   description: European Symposium on Research in Computer Security
   tags: [SEC, CONF, BKIF-2]
